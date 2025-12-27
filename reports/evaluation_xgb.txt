@@ -1,0 +1,12 @@
+
+Văn bản: 'shop giao hàng nhanh, sản phẩm chất lượng tốt, mình rất thích'
+-> Dự đoán: POS (Confidence: 94.96%)
+
+Văn bản: 'quá tệ, không bao giờ mua lại'
+-> Dự đoán: POS (Confidence: 53.53%)
+
+Văn bản: 'áo đẹp nhưng hơi rộng so với mình'
+-> Dự đoán: NEU (Confidence: 48.30%)
+
+Văn bản: 'excellent, good job shop!'
+-> Dự đoán: POS (Confidence: 92.44%)
